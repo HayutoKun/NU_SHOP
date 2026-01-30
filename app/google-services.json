@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1015060185199",
+    "project_id": "nu-shop-f4c89",
+    "storage_bucket": "nu-shop-f4c89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015060185199:android:ffeac4bf9ac4264ab58d9a",
+        "android_client_info": {
+          "package_name": "com.example.nu_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXKuievfwzqA9q_EGfdh_BcjjEHkqH8_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
